@@ -1,3 +1,63 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# T2I-Adapter: Guide Stable Diffusion With Style, Pose and Depth
+
+**T2I-Adapter from TencentARC adds small control models to Stable Diffusion for style, color, pose, edges and depth. A SECourses video shows its style transfer in ControlNet.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=tXaQAkOgezQ"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **SECourses keeps this copy for its Patreon members.** Our own 1-click installers, apps and updates are on Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Questions? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [TencentARC/T2I-Adapter](https://github.com/TencentARC/T2I-Adapter)
+
+A T2I-Adapter is a small network of about 70 million parameters that steers a text to image model while the large model stays unchanged. You give it a pose, a depth map, an edge drawing, a color palette or a style picture, and the result follows it.
+
+SECourses added its tutorial to this copy in March 2023. It shows the easy way to use the style adapter, inside the ControlNet extension of Automatic1111.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=tXaQAkOgezQ"><img src="https://img.youtube.com/vi/tXaQAkOgezQ/maxresdefault.jpg" width="100%" alt="Copy the Style of One Image Onto Another With Stable Diffusion: ControlNet Style Transfer (2023)"></a><br><a href="https://www.youtube.com/watch?v=tXaQAkOgezQ"><b>Copy the Style of One Image Onto Another With Stable Diffusion: ControlNet Style Transfer (2023)</b></a><br><a href="https://furkangozukara.com/videos/new-style-transfer-extension-controlnet-of-automatic1111-stable/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Stable Diffusion Tutorials, Automatic1111 Web UI & Google Colab Guides, DreamBooth, Textual Inversion / Embedding, LoRA, AI Upscaling, Video to Anime](https://furkangozukara.com/playlists/stable-diffusion-tutorials-automatic1111-web-ui-google-colab-guides/): Stable Diffusion Tutorials - Automatic1111 and Google Colab Guides - DreamBooth Training - Textual Inversion - Text Embedding - LoRA Training - AI Upscaling -.
+- [AI Image Generation and Editing Apps](https://furkangozukara.com/topics/ai-image/): Text-to-image and image editing apps and guides: Qwen Image, FLUX, HiDream, SANA, Forge, Automatic1111, InstantID, IC-Light, background removal and more.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Automatic1111 ControlNet Installer & Model Downloader BAT for Windows](https://www.patreon.com/posts/84875387)**: Automatic ControlNet installer BAT file for Automatic1111 on Windows that clones the extension and downloads all ControlNet models, skipping existing ones. ([guide](https://furkangozukara.com/apps/automatic1111-controlnet-installer-model-downloader-bat-for-windows/))
+- **[Automatic1111 SD Web UI 1-Click Installer: SDXL, ControlNet, xFormers](https://www.patreon.com/posts/86307255)**: Automatic1111 SD Web UI 1-click installer V13 for Windows, RunPod and Massed Compute with ADetailer, ControlNet, Deforum and xFormers, tested on an RTX 5090. ([guide](https://furkangozukara.com/apps/automatic1111-sd-web-ui-1-click-installer-sdxl-controlnet-xformers/))
+- **[FLUX Tools SwarmUI Tutorial: Inpainting, Outpainting, Redux & Canny](https://www.patreon.com/posts/117244318)**: FLUX.1 Tools complete SwarmUI tutorial: inpaint and outpaint with FLUX Fill, restyle and combine images with Redux, and guide images with Depth and Canny. ([guide](https://furkangozukara.com/apps/flux-tools-swarmui-tutorial-inpainting-outpainting-redux-canny/))
+
+## ❓ Questions and answers
+
+**How do I copy the style of an image in Automatic1111?**
+
+Use the style adapter in the ControlNet extension. The video above shows the models to download and the settings.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 <p align="center">
   <img src="assets/logo2.png" height=65>
 </p>
